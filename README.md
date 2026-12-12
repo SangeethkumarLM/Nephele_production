@@ -171,12 +171,6 @@ Tests cover URL validation, PCM sample rates, missing keys, origin checks, cance
 1. `backend/seed_db.py` is a legacy script for a module that no longer exists. Do not run it.
 2. Voice quality and latency depend on the network and the three providers. No latency numbers are published because none have been measured.
 
-## Author
-
-**Saravana Priyan**, [@codesbysaravana](https://github.com/codesbysaravana) · [c.saravanapriyan@gmail.com](mailto:c.saravanapriyan@gmail.com)
-
-Co-led with Joshua and the Cloud PeP student team.
-
 ## License
 
-Released under the [MIT License](LICENSE). Copyright (c) 2026 Saravana Priyan.
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Saravana Priyan .
