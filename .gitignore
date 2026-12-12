@@ -1,0 +1,66 @@
+# Environment & Secrets
+.env
+.env.*
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Database files (contain user data, regenerated locally)
+*.db
+
+# ML artifacts (regenerated via `python -m ml.train`)
+backend/ml/artifacts/
+
+# Large video files (stored in frontend/assets/, not in /videos/)
+videos/
+
+# Test scratch files
+test.py
+
+# Node modules (if any)
+node_modules/
+
+# Logs
+*.log
+
+# Internal notes & planning docs (not for GitHub)
+AUDIT_REPORT.md
+CLAUDE.md
+CLAUDE_CLI_KEYS.md
+Pinging.md
+VOICE_REASON.md
+error_log.md
+implementation_plan.md
+toUse.md
+
+md_files/
+QR/
+
+videos/
+
+claude/
+
+legacy/
+
+IMPLEMENTATION_ROADMAP.md
+SESSION_SUMMARY.md
+
+# Safe, empty templates are checked in; real environment files remain ignored.
+!.env.example
